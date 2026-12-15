@@ -1,0 +1,80 @@
+CS-402L: Data Science Lab - Lab 11 Results
+Deployment & LLM-Assisted Workflow
+
+1. LLM PROMPT & SUGGESTION
+Prompt:
+"I have a pandas DataFrame named df with columns age, balance (in euros), 
+and y (yes/no). Give simple pandas code to count missing values in these 
+columns and count zero balances. Should I remove zero balances? Explain 
+your cleaning advice in two sentences."
+
+LLM Suggested Code:
+df[["age", "balance", "y"]].isna().sum()
+(df["balance"] == 0).sum()
+
+LLM Cleaning Advice:
+You should not remove zero balances because having 0 euros in a bank account 
+is a valid financial state rather than a data error. Removing those rows 
+would discard legitimate customer records and bias your dataset.
+
+2. VERIFICATION & CLEANING DECISION
+Verification results:
+- LLM missing check (`isna().sum()`): age = 0, balance = 0, y = 0
+- Independent missing check (`len(df) - df["balance"].count()`): 0
+- LLM zero balance check (`(df["balance"] == 0).sum()`): 357
+- Independent zero balance check (`len(df[df["balance"] == 0])`): 357
+
+Decision:
+ACCEPTED. Both independent checks matched the LLM's counts (0 missing 
+values and 357 zero balances). All 357 zero-balance records were retained 
+because a zero account balance is valid banking data, and only missing 
+values were dropped via dropna(), leaving all 4,521 rows intact.
+
+3. TERMINAL TRAINING OUTPUT
+python task1_deployment.py --train
+Dataset rows: 4521
+Missing values:
+ age        0
+balance    0
+y          0
+dtype: int64
+Zero balances: 357
+Missing balance (check): 0
+Zero balances (check): 357
+Rows after cleaning: 4521
+Training: 3616 Testing: 905
+Test accuracy: 0.885
+Model saved: logistic_model.joblib
+
+4. STREAMLIT APP TEST RESULTS & RELOAD EVIDENCE
+Test Case 1 (Saved as prediction1.png):
+- Age: 35
+- Balance (EUR): 1000
+- Prediction: No
+- Probability of subscription (Yes): 10.62%
+
+Test Case 2 (Saved as prediction2.png):
+- Age: 50
+- Balance (EUR): 0
+- Prediction: No
+- Probability of subscription (Yes): 12.32%
+
+Saved Model Reload Evidence:
+After stopping the server with Ctrl+C and re-running 
+`python -m streamlit run task1_deployment.py`, the application launched 
+directly without executing `train_model()` (no dataset or accuracy logs 
+appeared in the terminal), confirming that `logistic_model.joblib` was 
+loaded directly from disk.
+
+5. REFLECTION QUESTIONS
+
+1. Why do we save the fitted pipeline instead of only the logistic regression classifier?
+Saving the entire fitted pipeline preserves the `StandardScaler` with the exact mean and standard deviation learned from the training set alongside the classifier. 
+This ensures that raw user inputs entered in the Streamlit app are scaled identically before prediction without risking data leakage or scale mismatch.
+
+2. What does the subscription probability in the Streamlit app represent?
+The subscription probability represents the logistic regression model's estimated likelihood (between 0% and 100%) that a customer with the given age and balance belongs to class 1 ("yes") and will subscribe to a term deposit.
+
+3. How did you verify the LLM’s suggestion, and why should zero balances not be removed automatically?
+The LLM's suggestion was verified by comparing its `isna().sum()` and equality counts against independent pandas calculations (`len(df) - count()` and boolean DataFrame filtering) on the actual dataset. 
+Zero balances should not be removed automatically because 0 EUR is a legitimate real-world account balance rather than missing or corrupted data, and deleting them would discard valid customer records.

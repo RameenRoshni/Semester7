@@ -1,0 +1,191 @@
+Loading input.csv...
+Loaded 1,800,000 records.
+
+SERIAL PROCESSING COMPLETED
+Students processed: 360,000
+Records processed: 1,800,000
+Processing time: 3.9824 seconds
+Output files generated:
+gpa.csv
+ranks.csv
+distribution.csv
+         16210102 function calls (16210074 primitive calls) in 14.831 seconds
+
+   Ordered by: cumulative time
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+      4/1    0.000    0.000   14.831   14.831 {built-in method builtins.exec}
+        1    0.012    0.012   14.831   14.831 serial.py:1(<module>)
+        1    2.725    2.725    8.644    8.644 serial.py:35(load_input)
+  1800001    3.199    0.000    5.646    0.000 csv.py:173(__next__)
+        1    3.057    3.057    3.975    3.975 serial.py:53(process_results)
+        1    0.897    0.897    2.195    2.195 serial.py:124(write_outputs)
+  1800002    1.535    0.000    1.550    0.000 {built-in method builtins.next}
+       23    0.839    0.036    1.218    0.053 {built-in method builtins.sorted}
+  1800000    0.526    0.000    0.526    0.000 serial.py:27(calculate_grade)
+  3600001    0.513    0.000    0.513    0.000 csv.py:159(fieldnames)
+   720363    0.429    0.000    0.429    0.000 {method 'writerow' of '_csv.writer' objects}
+  3600031    0.383    0.000    0.383    0.000 {built-in method builtins.len}
+  2160010    0.304    0.000    0.304    0.000 {method 'append' of 'list' objects}
+   360000    0.251    0.000    0.251    0.000 serial.py:144(<lambda>)
+   360000    0.127    0.000    0.127    0.000 serial.py:105(<lambda>)
+     4210    0.008    0.000    0.015    0.000 <frozen codecs>:322(decode)
+     4210    0.008    0.000    0.008    0.000 {built-in method _codecs.utf_8_decode}
+        4    0.006    0.002    0.006    0.002 {built-in method _io.open}
+        7    0.006    0.001    0.006    0.001 {method '__exit__' of '_io._IOBase' objects}
+      5/2    0.000    0.000    0.005    0.002 <frozen importlib._bootstrap>:1360(_find_and_load)
+      5/2    0.000    0.000    0.005    0.002 <frozen importlib._bootstrap>:1308(_find_and_load_unlocked)
+      5/2    0.000    0.000    0.004    0.002 <frozen importlib._bootstrap>:914(_load_unlocked)
+      3/2    0.000    0.000    0.004    0.002 <frozen importlib._bootstrap_external>:753(exec_module)
+     11/4    0.000    0.000    0.004    0.001 <frozen importlib._bootstrap>:483(_call_with_frames_removed)
+        1    0.000    0.000    0.003    0.003 decimal.py:1(<module>)
+        1    0.000    0.000    0.002    0.002 <frozen importlib._bootstrap_external>:1059(exec_module)
+        1    0.001    0.001    0.002    0.002 {built-in method _imp.exec_dynamic}
+        5    0.000    0.000    0.001    0.000 <frozen importlib._bootstrap>:1243(_find_spec)
+        3    0.000    0.000    0.001    0.000 <frozen importlib._bootstrap_external>:826(get_code)
+        4    0.000    0.000    0.001    0.000 <frozen importlib._bootstrap_external>:1284(find_spec)
+        4    0.000    0.000    0.001    0.000 <frozen importlib._bootstrap_external>:1255(_get_spec)
+        5    0.000    0.000    0.001    0.000 <frozen importlib._bootstrap>:809(module_from_spec)
+       12    0.000    0.000    0.001    0.000 {built-in method builtins.__build_class__}
+       13    0.000    0.000    0.001    0.000 <frozen importlib._bootstrap_external>:1357(find_spec)
+        1    0.000    0.000    0.001    0.001 numbers.py:1(<module>)
+        1    0.000    0.000    0.001    0.001 csv.py:1(<module>)
+        1    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1051(create_module)
+        1    0.000    0.000    0.000    0.000 {built-in method _imp.create_dynamic}
+        3    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:509(_compile_bytecode)
+        3    0.000    0.000    0.000    0.000 {built-in method marshal.loads}
+        1    0.000    0.000    0.000    0.000 __init__.py:361(namedtuple)
+        6    0.000    0.000    0.000    0.000 <frozen abc>:105(__new__)
+       20    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:145(_path_stat)
+        1    0.000    0.000    0.000    0.000 {built-in method builtins.eval}
+        5    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:419(__enter__)
+       20    0.000    0.000    0.000    0.000 {built-in method posix.stat}
+        3    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:947(get_data)
+       11    0.000    0.000    0.000    0.000 {built-in method __new__ of type object at 0xa99760}
+       76    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:131(_path_join)
+        6    0.000    0.000    0.000    0.000 {built-in method _abc._abc_init}
+        5    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:304(acquire)
+        5    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:736(_init_module_attrs)
+        3    0.000    0.000    0.000    0.000 {built-in method _io.open_code}
+        1    0.000    0.000    0.000    0.000 csv.py:145(__init__)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:239(cache_from_source)
+        4    0.000    0.000    0.000    0.000 <frozen abc>:110(register)
+        4    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:164(_path_isfile)
+        4    0.000    0.000    0.000    0.000 {built-in method _abc._abc_register}
+        7    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:635(cached)
+        1    0.000    0.000    0.000    0.000 {built-in method _csv.reader}
+        4    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:155(_path_is_mode_type)
+        1    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:1000(exec_module)
+        4    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:369(_get_cached)
+        5    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:162(__enter__)
+      8/4    0.000    0.000    0.000    0.000 <frozen abc>:121(__subclasscheck__)
+        1    0.000    0.000    0.000    0.000 {built-in method _imp.exec_builtin}
+        4    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1352(_get_spec)
+      8/4    0.000    0.000    0.000    0.000 {built-in method _abc._abc_subclasscheck}
+        1    0.000    0.000    0.000    0.000 numbers.py:57(Complex)
+        5    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:124(setdefault)
+        5    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:429(_get_module_lock)
+        5    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:423(__exit__)
+       10    0.000    0.000    0.000    0.000 {built-in method builtins.print}
+        4    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:560(spec_from_file_location)
+       17    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1233(_path_importer_cache)
+        1    0.000    0.000    0.000    0.000 numbers.py:328(Integral)
+        3    0.000    0.000    0.000    0.000 {built-in method _csv.register_dialect}
+       83    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:494(_verbose_message)
+        3    0.000    0.000    0.000    0.000 {method 'read' of '_io.BufferedReader' objects}
+        5    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:372(release)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:137(_path_split)
+      158    0.000    0.000    0.000    0.000 {method 'rstrip' of 'str' objects}
+        1    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:992(create_module)
+       84    0.000    0.000    0.000    0.000 {method 'join' of 'str' objects}
+        3    0.000    0.000    0.000    0.000 {built-in method _csv.writer}
+       42    0.000    0.000    0.000    0.000 <frozen abc>:7(abstractmethod)
+        1    0.000    0.000    0.000    0.000 {built-in method _imp.create_builtin}
+        5    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:985(find_spec)
+        3    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:966(path_stats)
+        1    0.000    0.000    0.000    0.000 {method 'disable' of '_lsprof.Profiler' objects}
+        4    0.000    0.000    0.000    0.000 {built-in method posix.getcwd}
+        1    0.000    0.000    0.000    0.000 csv.py:144(DictReader)
+        3    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:424(_classify_pyc)
+        5    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:74(__new__)
+        6    0.000    0.000    0.000    0.000 {built-in method builtins.max}
+        1    0.000    0.000    0.000    0.000 numbers.py:172(Real)
+        3    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:457(_validate_timestamp_pyc)
+        9    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:89(_unpack_uint32)
+        5    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:448(cb)
+        1    0.000    0.000    0.000    0.000 numbers.py:292(Rational)
+        4    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:1131(find_spec)
+        1    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:665(spec_from_loader)
+        7    0.000    0.000    0.000    0.000 {method '__enter__' of '_io._IOBase' objects}
+       12    0.000    0.000    0.000    0.000 {built-in method builtins.hasattr}
+        3    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:401(_check_name_wrapper)
+        5    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:232(__init__)
+       29    0.000    0.000    0.000    0.000 {method 'rpartition' of 'str' objects}
+        5    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:82(remove)
+        5    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:79(__init__)
+       28    0.000    0.000    0.000    0.000 {built-in method builtins.getattr}
+       13    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:1229(__exit__)
+        4    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:190(_path_abspath)
+       12    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:139(<genexpr>)
+       13    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:1225(__enter__)
+        5    0.000    0.000    0.000    0.000 {built-in method _imp.is_builtin}
+       25    0.000    0.000    0.000    0.000 {built-in method builtins.isinstance}
+       15    0.000    0.000    0.000    0.000 {method 'get' of 'dict' objects}
+        5    0.000    0.000    0.000    0.000 {method 'pop' of 'dict' objects}
+        4    0.000    0.000    0.000    0.000 {built-in method sys.intern}
+        5    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:648(parent)
+        5    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:173(__exit__)
+       10    0.000    0.000    0.000    0.000 {method '__enter__' of '_thread.RLock' objects}
+       23    0.000    0.000    0.000    0.000 {built-in method _imp.acquire_lock}
+        3    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:48(_new_module)
+       10    0.000    0.000    0.000    0.000 {method '__exit__' of '_thread.RLock' objects}
+       23    0.000    0.000    0.000    0.000 {built-in method _imp.release_lock}
+        4    0.000    0.000    0.000    0.000 {method 'isidentifier' of 'str' objects}
+        1    0.000    0.000    0.000    0.000 csv.py:198(DictWriter)
+        4    0.000    0.000    0.000    0.000 {built-in method _imp.find_frozen}
+        4    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:185(_path_isabs)
+       10    0.000    0.000    0.000    0.000 {built-in method _thread.get_ident}
+        1    0.000    0.000    0.000    0.000 <frozen codecs>:312(__init__)
+        4    0.000    0.000    0.000    0.000 {method '__contains__' of 'frozenset' objects}
+        1    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:504(_requires_builtin_wrapper)
+        3    0.000    0.000    0.000    0.000 <frozen codecs>:189(__init__)
+        3    0.000    0.000    0.000    0.000 {method 'items' of 'dict' objects}
+        1    0.000    0.000    0.000    0.000 {method 'split' of 'str' objects}
+        1    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:1409(_handle_fromlist)
+        3    0.000    0.000    0.000    0.000 {built-in method _imp._fix_co_filename}
+       10    0.000    0.000    0.000    0.000 {built-in method posix.fspath}
+        2    0.000    0.000    0.000    0.000 {built-in method time.perf_counter}
+        9    0.000    0.000    0.000    0.000 {built-in method from_bytes}
+        1    0.000    0.000    0.000    0.000 {method 'replace' of 'str' objects}
+        7    0.000    0.000    0.000    0.000 {method 'startswith' of 'str' objects}
+        1    0.000    0.000    0.000    0.000 csv.py:233(Sniffer)
+        1    0.000    0.000    0.000    0.000 csv.py:87(Dialect)
+        5    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:602(__init__)
+       13    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:71(_relax_case)
+        5    0.000    0.000    0.000    0.000 {method 'remove' of 'list' objects}
+        5    0.000    0.000    0.000    0.000 {method 'pop' of 'list' objects}
+        5    0.000    0.000    0.000    0.000 {built-in method _thread.allocate_lock}
+        6    0.000    0.000    0.000    0.000 {method 'rfind' of 'str' objects}
+        5    0.000    0.000    0.000    0.000 {method 'endswith' of 'str' objects}
+        5    0.000    0.000    0.000    0.000 {built-in method _weakref._remove_dead_weakref}
+        1    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1040(__init__)
+        5    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:415(__init__)
+        1    0.000    0.000    0.000    0.000 csv.py:118(excel)
+        3    0.000    0.000    0.000    0.000 {method 'add' of 'set' objects}
+        4    0.000    0.000    0.000    0.000 __init__.py:435(<genexpr>)
+        1    0.000    0.000    0.000    0.000 csv.py:133(unix_dialect)
+        1    0.000    0.000    0.000    0.000 {method 'setter' of 'property' objects}
+        5    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:656(has_location)
+        5    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:158(__init__)
+        1    0.000    0.000    0.000    0.000 numbers.py:37(Number)
+        3    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:917(__init__)
+        1    0.000    0.000    0.000    0.000 csv.py:128(excel_tab)
+        1    0.000    0.000    0.000    0.000 <string>:1(<module>)
+        1    0.000    0.000    0.000    0.000 {built-in method sys._getframemodulename}
+        1    0.000    0.000    0.000    0.000 <frozen codecs>:263(__init__)
+        3    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:942(get_filename)
+        3    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:750(create_module)
+        1    0.000    0.000    0.000    0.000 csv.py:156(__iter__)
+        1    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:1017(is_package)
+
+
